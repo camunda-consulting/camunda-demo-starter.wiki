@@ -1,4 +1,3 @@
-# Governance
 
 ## How we work
 
