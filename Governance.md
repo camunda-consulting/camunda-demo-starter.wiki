@@ -1,9 +1,9 @@
 
 ## How we work
 
-Labels 
+### Labels 
 
 
-## Meetings
+### Meetings
 - Prioritization Meeting 
 - Release Meeting
